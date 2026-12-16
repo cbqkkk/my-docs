@@ -14,3 +14,7 @@
 - [关于本项目](about.md)
 - [使用指南](guide.md)
 - [API 参考](api.md)
+
+## 更新记录
+
+- 2026-12-16：完成 GitHub Actions 自动部署验证。
